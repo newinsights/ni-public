@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<!-- DRAFT for review by a Spanish data-protection lawyer before publishing. Not legal advice. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sub-processors — newinsights</title>
+    <link rel="canonical" href="https://newinsights.ai/subprocessors.html">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="newinsights.ai">
+    <meta property="og:url" content="https://newinsights.ai/subprocessors.html">
+    <meta property="og:title" content="Sub-processors — newinsights.ai">
+    <meta property="og:description" content="The companies newinsights.ai uses to provide its service.">
+    <meta property="og:image" content="https://newinsights.ai/assets/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="newinsights.ai — a code-to-knowledge platform">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sub-processors — newinsights.ai">
+    <meta name="twitter:description" content="The companies newinsights.ai uses to provide its service.">
+    <meta name="twitter:image" content="https://newinsights.ai/assets/og-image.png">
+    <meta name="twitter:image:alt" content="newinsights.ai — a code-to-knowledge platform">
+
+    <meta name="theme-color" content="#22C55E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #FFFFFF;
+            --text: #1A1A2E;
+
+            --white: #FFFFFF;
+            --border: #E2E8E7;
+            --font-headline: 'Jost', sans-serif;
+            --font-body: 'Open Sans', sans-serif;
+        }
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: var(--font-body);
+            font-size: 17px;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            padding: 20px 0;
+        }
+
+        .nav-inner {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-family: var(--font-headline);
+            font-weight: 300;
+            font-size: 22px;
+            color: var(--text);
+            text-decoration: none;
+        }
+
+        .logo-dot { color: var(--text); }
+
+        .nav-cta {
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 15px;
+            color: var(--text);
+            text-decoration: none;
+        }
+
+        .nav-cta:hover { text-decoration: underline; }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .page-content {
+            padding-top: 80px;
+            padding-bottom: 96px;
+        }
+
+        .page-headline {
+            font-family: var(--font-headline);
+            font-weight: 300;
+            font-size: 40px;
+            line-height: 1.2;
+            color: var(--text);
+            margin-bottom: 8px;
+        }
+
+        .page-sublabel {
+            font-family: var(--font-body);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--text);
+            opacity: 0.5;
+            margin-bottom: 48px;
+        }
+
+        .policy-section {
+            margin-top: 48px;
+        }
+
+        .policy-section:first-of-type {
+            margin-top: 0;
+        }
+
+        .policy-section h2 {
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 20px;
+            color: var(--text);
+            margin-bottom: 12px;
+        }
+
+        .policy-section p {
+            margin-bottom: 12px;
+        }
+
+        .policy-section ul {
+            margin: 8px 0 12px 24px;
+            color: var(--text);
+        }
+
+        .policy-section ul li {
+            margin-bottom: 4px;
+        }
+
+        .policy-section a {
+            color: var(--text);
+            text-decoration: underline;
+        }
+
+        .policy-section a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            padding: 40px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-inner {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+            text-align: center;
+            font-size: 14px;
+            color: var(--text);
+            opacity: 0.5;
+        }
+
+        .footer-row { margin-bottom: 8px; }
+        .footer-row:last-child { margin-bottom: 0; }
+
+        .footer-inner a {
+            color: var(--text);
+            text-decoration: none;
+        }
+
+        .footer-inner a:hover { text-decoration: underline; }
+
+        .footer-sep { margin: 0 4px; }
+
+        @media (max-width: 768px) {
+            .page-headline { font-size: 32px; }
+            .page-content { padding-top: 48px; padding-bottom: 64px; }
+        }
+
+        /* Legal pages: open items, sub-headings, lists and tables */
+        mark {
+            background: #FEF3C7;
+            color: var(--text);
+            padding: 0 3px;
+        }
+
+        .draft-note {
+            border: 1px solid var(--border);
+            background: #FAFAF9;
+            padding: 16px 20px;
+            margin-bottom: 48px;
+            font-size: 15px;
+        }
+
+        .policy-section h3 {
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 17px;
+            color: var(--text);
+            margin: 24px 0 8px;
+        }
+
+        .policy-section ol {
+            margin: 8px 0 12px 24px;
+            color: var(--text);
+        }
+
+        .policy-section ol li {
+            margin-bottom: 4px;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+            margin: 12px 0 16px;
+        }
+
+        .table-wrap table {
+            border-collapse: collapse;
+            width: 100%;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .table-wrap th,
+        .table-wrap td {
+            text-align: left;
+            vertical-align: top;
+            padding: 10px 12px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .table-wrap th {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-inner">
+            <a href="index.html" class="logo">newinsights<span class="logo-dot">.</span></a>
+            <a href="index.html#cta" class="nav-cta">Request Access</a>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <div class="container">
+            <h1 class="page-headline">Sub-processors</h1>
+            <p class="page-sublabel">Draft of 24 December 2026</p>
+
+            <div class="draft-note">
+                <strong>Draft for legal review.</strong> This text is not yet in force. Items marked like <mark>[to confirm: &hellip;]</mark> are still open.
+            </div>
+
+            <div class="policy-section">
+                <h2>What this page is</h2>
+                <p>When a customer uses newinsights.ai, Evidence Labs SL processes the customer&rsquo;s content (source code and any personal data in it, generated documentation, questions and answers) on the customer&rsquo;s behalf, under our <a href="dpa.html">Data Processing Agreement</a>. This page lists the other companies (&ldquo;sub-processors&rdquo;) that we use to provide the service and that may receive personal data as part of it. Two of them, Auth0 and Slack, receive account data only, which we handle as controller as described in our <a href="privacy.html">Privacy Policy</a>.</p>
+                <p>This page is Annex 3 of the Data Processing Agreement.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>Current sub-processors</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Service</th><th>What it receives</th><th>Location</th><th>Transfer basis</th></tr></thead>
+                        <tbody>
+                        <tr><td>Google Cloud (Google Ireland Ltd / Google LLC)</td><td>Hosting of the service: application servers, database, uploaded code, secrets and logs</td><td>EU (europe-west1, Belgium)</td><td>Google Cloud Data Processing Addendum; Google LLC is certified under the EU-US Data Privacy Framework (DPF)</td></tr>
+                        <tr><td>Google AI (Vertex AI, Gemini API)</td><td>Code and prompts, when a Google model is used</td><td>EU or US, depending on the model</td><td>Google processor terms; DPF</td></tr>
+                        <tr><td>Auth0 by Okta</td><td>Sign-in data: name, email address and account identifiers</td><td><mark>[to confirm: Auth0 tenant region]</mark></td><td>Okta Data Processing Addendum; DPF status <mark>[to confirm: Okta DPF status]</mark></td></tr>
+                        <tr><td>GitHub, Inc.</td><td>Repository access, when a customer connects GitHub</td><td>US</td><td>GitHub Data Protection Agreement; GitHub is DPF-certified in its own name</td></tr>
+                        <tr><td>OpenRouter, Inc.</td><td>Code and prompts (AI gateway). OpenRouter chooses the upstream model provider; we instruct it not to use providers that collect or train on the data</td><td>US; upstream providers vary</td><td>OpenRouter Data Processing Addendum incorporating the EU Standard Contractual Clauses (modules 2 and 3); not DPF-certified</td></tr>
+                        <tr><td>OpenAI</td><td>Code and prompts, when an OpenAI model is used</td><td>US</td><td>OpenAI Data Processing Addendum with Standard Contractual Clauses; not DPF-certified</td></tr>
+                        <tr><td>Anthropic</td><td>Code and prompts, when an Anthropic model is used</td><td>US</td><td>Anthropic Data Processing Addendum with Standard Contractual Clauses; not DPF-certified</td></tr>
+                        <tr><td>MiniMax</td><td>Code and prompts, when a MiniMax model is used</td><td><mark>[to confirm: location]</mark></td><td><mark>[to confirm: transfer basis]</mark></td></tr>
+                        <tr><td>Slack (Salesforce)</td><td>Internal notice to our team of a new sign-up (name and email address)</td><td>US</td><td>DPF (Salesforce)</td></tr>
+                        <tr><td>Email delivery provider <mark>[to confirm: provider name]</mark></td><td>Email address and the content of service notifications</td><td><mark>[to confirm: location]</mark></td><td><mark>[to confirm: transfer basis]</mark></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>Which AI provider receives code and prompts depends on the AI model the customer&rsquo;s organisation chooses for a run. A provider only receives data when its model is used.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>If you bring your own AI key</h2>
+                <p>An organisation can connect its own account with an AI provider (&ldquo;bring your own key&rdquo;). In that case the organisation has its own contract with that provider, and that provider&rsquo;s terms apply between them. We pass the code and prompts to the provider on the organisation&rsquo;s instruction, but the provider is not our sub-processor for that use.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>International transfers</h2>
+                <p>We host the service in the EU. Where a sub-processor is outside the European Economic Area, we rely on the EU-US Data Privacy Framework where the recipient is certified, and on the European Commission&rsquo;s Standard Contractual Clauses otherwise. The Data Privacy Framework is currently under appeal at the Court of Justice of the European Union (case C-703/25 P); if it stopped applying, the Standard Contractual Clauses would be the fallback.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>How we tell customers about changes</h2>
+                <p>Before we add or replace a sub-processor, we update this page and tell the administrators of each customer organisation by email <mark>[to confirm: notice period, e.g. 30 days in advance, and the channel]</mark>. A customer can object on reasonable data-protection grounds as set out in section 7 of the <a href="dpa.html">Data Processing Agreement</a>.</p>
+                <p>Questions about this list: <a href="mailto:privacy@newinsights.ai">privacy@newinsights.ai</a>.</p>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-row">&copy; 2026 Evidence Labs SL. All rights reserved.</div>
+            <div class="footer-row">
+                <a href="https://newinsights.ai">newinsights.ai</a>
+                <span class="footer-sep">&middot;</span>
+                <a href="impressum.html">Impressum</a>
+                <span class="footer-sep">&middot;</span>
+                <a href="privacy.html">Privacy Policy</a>
+                <span class="footer-sep">&middot;</span>
+                <a href="terms.html">Terms</a>
+                <span class="footer-sep">&middot;</span>
+                <a href="dpa.html">DPA</a>
+                <span class="footer-sep">&middot;</span>
+                <a href="subprocessors.html">Sub-processors</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

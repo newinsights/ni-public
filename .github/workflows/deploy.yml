@@ -21,6 +21,9 @@ on:
       - 'index.html'
       - 'impressum.html'
       - 'privacy.html'
+      - 'terms.html'
+      - 'dpa.html'
+      - 'subprocessors.html'
       - 'nginx.conf'
   # Manual trigger, for re-deploying without an empty commit — e.g. after
   # changing something on the VM itself.
@@ -92,6 +95,9 @@ jobs:
           sudo cp /home/hi/ni-public/index.html /var/www/newinsights/index.html && \
           sudo cp /home/hi/ni-public/impressum.html /var/www/newinsights/impressum.html && \
           sudo cp /home/hi/ni-public/privacy.html /var/www/newinsights/privacy.html && \
+          sudo cp /home/hi/ni-public/terms.html /var/www/newinsights/terms.html && \
+          sudo cp /home/hi/ni-public/dpa.html /var/www/newinsights/dpa.html && \
+          sudo cp /home/hi/ni-public/subprocessors.html /var/www/newinsights/subprocessors.html && \
           sudo systemctl reload nginx"
 
       # A green deploy step only proves the commands exited 0. This proves a
