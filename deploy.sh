@@ -48,7 +48,7 @@ mkdir -p "$WEB_ROOT"
 
 # Step 3: Copy website files
 log_info "Copying website files..."
-for f in index.html impressum.html privacy.html favicon.png favicon.svg; do
+for f in index.html impressum.html privacy.html terms.html dpa.html subprocessors.html favicon.png favicon.svg; do
     if [[ -f "$SCRIPT_DIR/$f" ]]; then
         cp "$SCRIPT_DIR/$f" "$WEB_ROOT/$f"
     fi

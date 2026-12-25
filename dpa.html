@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<!-- DRAFT for review by a Spanish data-protection lawyer before publishing. Not legal advice. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Processing Agreement — newinsights</title>
+    <link rel="canonical" href="https://newinsights.ai/dpa.html">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="newinsights.ai">
+    <meta property="og:url" content="https://newinsights.ai/dpa.html">
+    <meta property="og:title" content="Data Processing Agreement — newinsights.ai">
+    <meta property="og:description" content="Data Processing Agreement (GDPR Art. 28) for newinsights.ai customers.">
+    <meta property="og:image" content="https://newinsights.ai/assets/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="newinsights.ai — a code-to-knowledge platform">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Data Processing Agreement — newinsights.ai">
+    <meta name="twitter:description" content="Data Processing Agreement (GDPR Art. 28) for newinsights.ai customers.">
+    <meta name="twitter:image" content="https://newinsights.ai/assets/og-image.png">
+    <meta name="twitter:image:alt" content="newinsights.ai — a code-to-knowledge platform">
+
+    <meta name="theme-color" content="#22C55E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #FFFFFF;
+            --text: #1A1A2E;
+
+            --white: #FFFFFF;
+            --border: #E2E8E7;
+            --font-headline: 'Jost', sans-serif;
+            --font-body: 'Open Sans', sans-serif;
+        }
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: var(--font-body);
+            font-size: 17px;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            padding: 20px 0;
+        }
+
+        .nav-inner {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-family: var(--font-headline);
+            font-weight: 300;
+            font-size: 22px;
+            color: var(--text);
+            text-decoration: none;
+        }
+
+        .logo-dot { color: var(--text); }
+
+        .nav-cta {
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 15px;
+            color: var(--text);
+            text-decoration: none;
+        }
+
+        .nav-cta:hover { text-decoration: underline; }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .page-content {
+            padding-top: 80px;
+            padding-bottom: 96px;
+        }
+
+        .page-headline {
+            font-family: var(--font-headline);
+            font-weight: 300;
+            font-size: 40px;
+            line-height: 1.2;
+            color: var(--text);
+            margin-bottom: 8px;
+        }
+
+        .page-sublabel {
+            font-family: var(--font-body);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--text);
+            opacity: 0.5;
+            margin-bottom: 48px;
+        }
+
+        .policy-section {
+            margin-top: 48px;
+        }
+
+        .policy-section:first-of-type {
+            margin-top: 0;
+        }
+
+        .policy-section h2 {
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 20px;
+            color: var(--text);
+            margin-bottom: 12px;
+        }
+
+        .policy-section p {
+            margin-bottom: 12px;
+        }
+
+        .policy-section ul {
+            margin: 8px 0 12px 24px;
+            color: var(--text);
+        }
+
+        .policy-section ul li {
+            margin-bottom: 4px;
+        }
+
+        .policy-section a {
+            color: var(--text);
+            text-decoration: underline;
+        }
+
+        .policy-section a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            padding: 40px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-inner {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+            text-align: center;
+            font-size: 14px;
+            color: var(--text);
+            opacity: 0.5;
+        }
+
+        .footer-row { margin-bottom: 8px; }
+        .footer-row:last-child { margin-bottom: 0; }
+
+        .footer-inner a {
+            color: var(--text);
+            text-decoration: none;
+        }
+
+        .footer-inner a:hover { text-decoration: underline; }
+
+        .footer-sep { margin: 0 4px; }
+
+        @media (max-width: 768px) {
+            .page-headline { font-size: 32px; }
+            .page-content { padding-top: 48px; padding-bottom: 64px; }
+        }
+
+        /* Legal pages: open items, sub-headings, lists and tables */
+        mark {
+            background: #FEF3C7;
+            color: var(--text);
+            padding: 0 3px;
+        }
+
+        .draft-note {
+            border: 1px solid var(--border);
+            background: #FAFAF9;
+            padding: 16px 20px;
+            margin-bottom: 48px;
+            font-size: 15px;
+        }
+
+        .policy-section h3 {
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 17px;
+            color: var(--text);
+            margin: 24px 0 8px;
+        }
+
+        .policy-section ol {
+            margin: 8px 0 12px 24px;
+            color: var(--text);
+        }
+
+        .policy-section ol li {
+            margin-bottom: 4px;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+            margin: 12px 0 16px;
+        }
+
+        .table-wrap table {
+            border-collapse: collapse;
+            width: 100%;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .table-wrap th,
+        .table-wrap td {
+            text-align: left;
+            vertical-align: top;
+            padding: 10px 12px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .table-wrap th {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-inner">
+            <a href="index.html" class="logo">newinsights<span class="logo-dot">.</span></a>
+            <a href="index.html#cta" class="nav-cta">Request Access</a>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <div class="container">
+            <h1 class="page-headline">Data Processing Agreement</h1>
+            <p class="page-sublabel">Draft of 24 December 2026</p>
+
+            <div class="draft-note">
+                <strong>Draft for legal review.</strong> This text is not yet in force. Items marked like <mark>[to confirm: &hellip;]</mark> are still open.
+            </div>
+
+            <p><strong>Version 2026-12-24 (draft)</strong></p>
+
+            <div class="policy-section" id="parties">
+                <h2>Parties and how this agreement applies</h2>
+                <p>This Data Processing Agreement (&ldquo;DPA&rdquo;) is between the customer that uses newinsights.ai (the &ldquo;customer&rdquo;, acting as controller) and <strong>Evidence Labs, S.L.</strong> (sociedad unipersonal), Calle Juan Fermín Gilisagasti 2 y 4, Polígono Empresarial Zuatzu, 20018 <mark>[to confirm: postcode, not stated in the deed]</mark> Donostia-San Sebastián, Gipuzkoa, Spain, provisional NIF B32595472 <mark>[to confirm: permanent NIF]</mark> (&ldquo;we&rdquo;, acting as processor).</p>
+                <p>It is incorporated by reference into our <a href="terms.html">Terms of Service</a> and is accepted with them. It sets out the terms required by Article 28 of the General Data Protection Regulation (EU) 2016/679 (&ldquo;GDPR&rdquo;). If the customer is itself a processor for another controller, we act as its sub-processor and this DPA applies in the same way.</p>
+                <p>Terms such as &ldquo;personal data&rdquo;, &ldquo;processing&rdquo;, &ldquo;controller&rdquo;, &ldquo;processor&rdquo;, &ldquo;data subject&rdquo; and &ldquo;personal data breach&rdquo; have the meaning given in the GDPR. &ldquo;Customer personal data&rdquo; means personal data in customer content (as defined in the Terms) that we process for the customer.</p>
+            </div>
+
+            <div class="policy-section" id="duration">
+                <h2>1. Subject matter and duration</h2>
+                <p>We process customer personal data to provide the newinsights.ai service to the customer. This DPA applies for as long as the Terms are in force and, after that, until we have deleted or returned all customer personal data under section 11.</p>
+            </div>
+
+            <div class="policy-section" id="nature">
+                <h2>2. Nature and purpose</h2>
+                <p>The nature and purpose of the processing, the types of personal data and the categories of data subjects are described in Annex 1.</p>
+            </div>
+
+            <div class="policy-section" id="customer">
+                <h2>3. The customer&rsquo;s responsibilities</h2>
+                <p>The customer is responsible for having a lawful basis for the processing it instructs, for the accuracy of customer personal data, and for informing data subjects where required. The customer should not put special categories of personal data (Art. 9 GDPR) or data about criminal convictions into the service.</p>
+            </div>
+
+            <div class="policy-section" id="instructions">
+                <h2>4. Instructions</h2>
+                <p>We process customer personal data only on the customer&rsquo;s documented instructions, including with regard to transfers outside the European Economic Area, unless EU or Member State law requires otherwise; in that case we will tell the customer before processing, unless that law forbids it. The customer&rsquo;s instructions are these Terms and this DPA, the settings it chooses in the service (for example the AI model used for a run, or connecting its own AI provider account), and any further written instructions we agree. We will tell the customer at once if we believe an instruction infringes data protection law.</p>
+            </div>
+
+            <div class="policy-section" id="confidentiality">
+                <h2>5. Confidentiality</h2>
+                <p>We ensure that everyone we authorise to process customer personal data is bound by a duty of confidentiality, by contract or by law.</p>
+            </div>
+
+            <div class="policy-section" id="security">
+                <h2>6. Security</h2>
+                <p>We take the technical and organisational measures required by Article 32 GDPR, described in Annex 2. We may update them, provided the overall level of protection does not decrease.</p>
+            </div>
+
+            <div class="policy-section" id="subprocessors">
+                <h2>7. Sub-processors</h2>
+                <ul>
+                    <li>The customer gives a general authorisation for us to use sub-processors. The current list is on our <a href="subprocessors.html">sub-processors page</a> (Annex 3).</li>
+                    <li>We will tell the customer of any intended addition or replacement of a sub-processor at least <mark>[to confirm: notice period, e.g. 30 days]</mark> in advance, by email to its organisation administrators and by updating that page.</li>
+                    <li>The customer may object on reasonable data-protection grounds within <mark>[to confirm: objection period, e.g. 14 days]</mark> of the notice. We will then discuss the objection in good faith. If we cannot resolve it, the customer may end the Terms for the affected service before the change takes effect <mark>[to confirm: refund of prepaid fees, if any]</mark>.</li>
+                    <li>We impose on each sub-processor, by contract, data protection obligations that offer the same level of protection as this DPA, and we remain responsible to the customer for its performance.</li>
+                </ul>
+            </div>
+
+            <div class="policy-section" id="rights">
+                <h2>8. Help with data subject requests</h2>
+                <p>Taking into account the nature of the processing, we help the customer by appropriate measures to answer requests from data subjects exercising their rights under Chapter III GDPR. If we receive such a request directly, we will pass it to the customer without undue delay and will not answer it ourselves unless the customer instructs us to. Today this help is given by email to <a href="mailto:privacy@newinsights.ai">privacy@newinsights.ai</a>.</p>
+            </div>
+
+            <div class="policy-section" id="assistance">
+                <h2>9. Help with security, impact assessments and consultations</h2>
+                <p>Taking into account the nature of the processing and the information available to us, we help the customer meet its obligations under Articles 32 to 36 GDPR, including data protection impact assessments and prior consultation with a supervisory authority.</p>
+            </div>
+
+            <div class="policy-section" id="breach">
+                <h2>10. Personal data breaches</h2>
+                <p>We will notify the customer of a personal data breach affecting customer personal data without undue delay after becoming aware of it, and aim to do so within 48 hours <mark>[to confirm: notification target]</mark>. The notice will describe, as far as we know at the time, the nature of the breach, the categories and approximate number of data subjects and records concerned, the likely consequences, and the measures taken or proposed. We will provide further information as it becomes available and help the customer meet its own notification duties.</p>
+            </div>
+
+            <div class="policy-section" id="deletion">
+                <h2>11. Deletion or return at the end</h2>
+                <p>When the Terms end, the customer can export its documentation as described in the Terms. We will then delete customer personal data within <mark>[to confirm: deletion period, e.g. 30 days]</mark>, unless EU or Member State law requires us to keep it. Copies in backups are removed as the backups expire (see Annex 2).</p>
+            </div>
+
+            <div class="policy-section" id="audits">
+                <h2>12. Information and audits</h2>
+                <p>We make available to the customer the information needed to show that we meet the obligations in Article 28 GDPR, for example by answering reasonable security questionnaires. We allow for and contribute to audits, including inspections, by the customer or an auditor it mandates who is bound by confidentiality, on at least <mark>[to confirm: notice period, e.g. 30 days]</mark> notice, during business hours, no more than once a year unless a supervisory authority requires it or a personal data breach has occurred <mark>[to confirm: audit frequency and who bears the cost]</mark>.</p>
+            </div>
+
+            <div class="policy-section" id="transfers">
+                <h2>13. International transfers</h2>
+                <p>We host the service in the EU (Google Cloud, Belgium). Some sub-processors are outside the European Economic Area, as shown on the sub-processors page. For each such transfer we rely on the recipient&rsquo;s certification under the EU-US Data Privacy Framework, or on the Standard Contractual Clauses adopted by Commission Implementing Decision (EU) 2021/914 signed with the recipient.</p>
+                <p>Where a transfer between the customer and us itself requires a transfer mechanism, the Standard Contractual Clauses, in the module that fits the parties&rsquo; roles, are incorporated into this DPA by reference. If there is a conflict between the Standard Contractual Clauses and this DPA, the Clauses prevail.</p>
+            </div>
+
+            <div class="policy-section" id="precedence">
+                <h2>14. Liability and order of precedence</h2>
+                <p>Each party&rsquo;s liability under this DPA is subject to the limitations in the Terms, except where the law does not allow them to be limited. On matters of data protection, this DPA prevails over the Terms.</p>
+            </div>
+
+            <div class="policy-section" id="art28">
+                <h2>Where the Article 28(3) terms are</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Requirement</th><th>Where</th></tr></thead>
+                        <tbody>
+                        <tr><td>Processing only on documented instructions, including on transfers (Art. 28(3)(a))</td><td>Section 4</td></tr>
+                        <tr><td>Confidentiality of authorised persons (Art. 28(3)(b))</td><td>Section 5</td></tr>
+                        <tr><td>Security measures under Art. 32 (Art. 28(3)(c))</td><td>Section 6, Annex 2</td></tr>
+                        <tr><td>Conditions for engaging sub-processors (Art. 28(2), (3)(d) and (4))</td><td>Section 7, Annex 3</td></tr>
+                        <tr><td>Help with data subject requests (Art. 28(3)(e))</td><td>Section 8</td></tr>
+                        <tr><td>Help with Art. 32&ndash;36 obligations (Art. 28(3)(f))</td><td>Sections 9 and 10</td></tr>
+                        <tr><td>Deletion or return at the end (Art. 28(3)(g))</td><td>Section 11</td></tr>
+                        <tr><td>Information and audits (Art. 28(3)(h))</td><td>Section 12</td></tr>
+                        <tr><td>Notice of instructions that infringe the law (Art. 28(3), final sentence)</td><td>Section 4</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="policy-section" id="annex-1">
+                <h2>Annex 1: Details of the processing</h2>
+                <div class="table-wrap">
+                    <table>
+                                                <tbody>
+                        <tr><td>Subject matter</td><td>Providing the newinsights.ai service to the customer</td></tr>
+                        <tr><td>Duration</td><td>For the term of the Terms of Service and until deletion under section 11</td></tr>
+                        <tr><td>Nature of the processing</td><td>Receiving code from a connected GitHub repository or an uploaded archive; storing it; parsing it; sending code and prompts to AI models to generate documentation; storing the documentation; answering questions about it in Ask and through the MCP server; logging and backup</td></tr>
+                        <tr><td>Purpose</td><td>Generating and serving documentation of the customer&rsquo;s code, and answering questions about it, as the customer instructs</td></tr>
+                        <tr><td>Categories of data subjects</td><td>People whose personal data appears in the customer&rsquo;s code and repository data (for example commit authors and people named in comments); the customer&rsquo;s users who ask questions or give feedback</td></tr>
+                        <tr><td>Types of personal data</td><td>Names, email addresses and usernames in commit metadata and code comments; any other personal data the customer chooses to include in its code; questions and answers in Ask; feedback; run logs</td></tr>
+                        <tr><td>Special categories</td><td>Not intended. The customer should not include them (section 3)</td></tr>
+                        <tr><td>Retention</td><td>Ask conversation text: 90 days after the last question in a conversation. Feedback copies: 30 days. Uploaded code archives and commit author names: kept until deleted on request; automatic expiry is being added <mark>[to confirm: retention periods]</mark>. Run logs: <mark>[to confirm: retention period]</mark>. Backups: 7 days <mark>[to confirm: backup retention]</mark></td></tr>
+                        <tr><td>Location</td><td>Hosting in the EU (Google Cloud, europe-west1, Belgium). AI processing may take place in the US, depending on the model; see Annex 3</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="policy-section" id="annex-2">
+                <h2>Annex 2: Technical and organisational measures</h2>
+                <p>This annex describes the measures in place today. Items marked &ldquo;planned&rdquo; are not yet in place.</p>
+                <h3>In place</h3>
+                <ul>
+                    <li><strong>EU hosting:</strong> the service runs on Google Cloud in the europe-west1 region (Belgium): application servers on Cloud Run, the database on Cloud SQL (PostgreSQL), uploaded code in Cloud Storage.</li>
+                    <li><strong>Encryption in transit:</strong> connections to the service use HTTPS (TLS).</li>
+                    <li><strong>Encryption at rest:</strong> data stored on Google Cloud is encrypted at rest by the platform <mark>[to confirm: confirm and describe]</mark>.</li>
+                    <li><strong>Access control:</strong> users sign in through Auth0 (Google, GitHub, or a one-time code sent by email). Access to an organisation&rsquo;s data depends on membership of that organisation and the member&rsquo;s role.</li>
+                    <li><strong>Tenant isolation:</strong> each customer organisation&rsquo;s data is kept separate and is available only to that organisation&rsquo;s members.</li>
+                    <li><strong>Secrets:</strong> keys and credentials are held in Google Secret Manager, not in code.</li>
+                    <li><strong>Backups:</strong> automated database backups with point-in-time recovery, kept for 7 days <mark>[to confirm: backup retention]</mark>.</li>
+                    <li><strong>Logging:</strong> request logs are kept on the hosting platform for troubleshooting and security.</li>
+                    <li><strong>Staff access:</strong> access to production systems is limited to <mark>[to confirm: who has access and how it is controlled]</mark>.</li>
+                    <li><strong>Breach handling:</strong> personal data breaches are handled and notified as described in section 10.</li>
+                </ul>
+                <h3>Planned</h3>
+                <ul>
+                    <li>Automatic expiry for uploaded code archives, commit author names and administrative logs (today kept until deleted on request).</li>
+                    <li>Self-hosting the fonts and scripts that some application pages load from public content delivery networks.</li>
+                    <li>Self-service data export and deletion for customers (today handled on request) <mark>[to confirm: whether and when]</mark>.</li>
+                </ul>
+            </div>
+
+            <div class="policy-section" id="annex-3">
+                <h2>Annex 3: Sub-processors</h2>
+                <p>The current list of sub-processors, what each receives, where it processes data and the transfer safeguard used, is on our <a href="subprocessors.html">sub-processors page</a>.</p>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-row">&copy; 2026 Evidence Labs, S.L. (sociedad unipersonal). All rights reserved.</div>
+            <div class="footer-row">
+                <a href="https://newinsights.ai">newinsights.ai</a>
+                <span class="footer-sep">&middot;</span>
+                <a href="impressum.html">Impressum</a>
+                <span class="footer-sep">&middot;</span>
+                <a href="privacy.html">Privacy Policy</a>
+                <span class="footer-sep">&middot;</span>
+                <a href="terms.html">Terms</a>
+                <span class="footer-sep">&middot;</span>
+                <a href="dpa.html">DPA</a>
+                <span class="footer-sep">&middot;</span>
+                <a href="subprocessors.html">Sub-processors</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

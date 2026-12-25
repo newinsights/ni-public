@@ -5,8 +5,9 @@ Static landing page for https://newinsights.ai/
 ## Deployment to Google VM
 
 Pushing to `main` deploys automatically via `.github/workflows/deploy.yml` —
-but only when `index.html`, `impressum.html`, `privacy.html` or `nginx.conf`
-changes, so a README edit does not reload nginx.
+but only when `index.html`, `impressum.html`, `privacy.html`, `terms.html`,
+`dpa.html`, `subprocessors.html` or `nginx.conf` changes, so a README edit does
+not reload nginx.
 
 The workflow does not just run the deploy; it then fetches the live site and
 compares its sha256 against the committed `index.html`, and asserts the HTML
@@ -76,6 +77,9 @@ sudo cp /home/hi/ni-public/nginx.conf /etc/nginx/sites-available/newinsights && 
 sudo cp /home/hi/ni-public/index.html /var/www/newinsights/index.html && \
 sudo cp /home/hi/ni-public/impressum.html /var/www/newinsights/impressum.html && \
 sudo cp /home/hi/ni-public/privacy.html /var/www/newinsights/privacy.html && \
+sudo cp /home/hi/ni-public/terms.html /var/www/newinsights/terms.html && \
+sudo cp /home/hi/ni-public/dpa.html /var/www/newinsights/dpa.html && \
+sudo cp /home/hi/ni-public/subprocessors.html /var/www/newinsights/subprocessors.html && \
 sudo nginx -t && \
 sudo systemctl reload nginx"
 ```
@@ -144,6 +148,9 @@ The marketing homepage is completely isolated from scribe deployments:
 - `index.html` - Marketing landing page
 - `impressum.html` - Impressum (legal notice)
 - `privacy.html` - Privacy Policy (GDPR)
+- `terms.html` - Terms of Service
+- `dpa.html` - Data Processing Agreement (GDPR Art. 28)
+- `subprocessors.html` - Sub-processor list (Annex 3 of the DPA)
 - `nginx.conf` - Nginx configuration: static homepage + Cloud Run reverse proxy
 - `deploy.sh` - Automated first-time deployment script
 
